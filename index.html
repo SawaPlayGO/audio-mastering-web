@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MixWise — Услышьте больше</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hero-wrapper">
+        <!-- Шапка сайта -->
+        <header class="header">
+            <div class="container header__container">
+                <a href="/" class="logo">
+                    <img src="assets/logo.svg" alt="MixWise" class="logo__icon">
+                    <span class="logo__text">MixWise</span>
+                </a>
+
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li><a href="#how-it-works" class="nav__link">Как это работает</a></li>
+                        <li><a href="#what-is-check" class="nav__link">Что проверяем</a></li>
+                        <li><a href="#faq" class="nav__link">Вопросы и ответы</a></li>
+                    </ul>
+                </nav>
+
+                <a href="#start" class="btn btn--light">
+                    Начать проверку
+                    <span class="btn__arrow">→</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- Основной контент (Hero) -->
+        <main class="hero">
+            <div class="container hero__container">
+                <!-- Левая колонка -->
+                <div class="hero__content">
+                    <span class="hero__eyebrow">СЛУШАЙТЕ ВНИМАТЕЛЬНО. ТВОРИТЕ СВОБОДНО.</span>
+                    <h1 class="hero__title">Услышьте то, что мешает вашему звуку.</h1>
+                    <p class="hero__subtitle">
+                        MixWise анализирует аудиофайлы, находит ошибки и показывает, на какие моменты обратить внимание.
+                    </p>
+
+                    <div class="hero__actions">
+                        <a href="#upload" class="btn btn--dark">
+                            Проверить аудиофайл
+                            <span class="btn__circle-arrow">→</span>
+                        </a>
+                        <a href="#how-it-works" class="btn btn--ghost">
+                            <span class="btn__play">▶</span>
+                            Как это работает
+                        </a>
+                    </div>
+
+                    <p class="hero__footnote">От файла — к понятному отчёту о звуке</p>
+                </div>
+
+                <!-- Правая колонка с плавающими карточками -->
+                <div class="hero__cards">
+                    <!-- Карточка 03 -->
+                    <div class="status-card status-card--03">
+                        <div class="status-card__top">
+                            <span class="status-card__label">РЕЗУЛЬТАТ</span>
+                            <span class="status-card__num status-card__num--green">03</span>
+                        </div>
+                        <div class="status-card__title">
+                            <span class="icon-check">✓</span> Отчёт готов
+                        </div>
+                        <div class="status-card__desc">Понятно, что и где исправить</div>
+                    </div>
+
+                    <!-- Карточка 02 -->
+                    <div class="status-card status-card--02">
+                        <div class="status-card__top">
+                            <span class="status-card__label">АНАЛИЗ</span>
+                            <span class="status-card__num status-card__num--red">02</span>
+                        </div>
+                        <div class="status-card__title">
+                            <span class="icon-warn">!</span> Найден клиппинг
+                        </div>
+                        <!-- Вейвформа -->
+                        <div class="waveform" aria-hidden="true">
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span class="is-peak"></span>
+                            <span class="is-peak"></span><span class="is-peak"></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                        <div class="status-card__desc">00:42 — 00:45 · перегрузка сигнала</div>
+                    </div>
+
+                    <!-- Карточка 01 -->
+                    <div class="status-card status-card--01">
+                        <div class="status-card__top">
+                            <span class="status-card__label">ЗАГРУЗКА</span>
+                            <span class="status-card__num status-card__num--blue">01</span>
+                        </div>
+                        <div class="status-card__title">Аудиофайл загружен</div>
+                        <div class="status-card__desc">Запись.wav · 02:34</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

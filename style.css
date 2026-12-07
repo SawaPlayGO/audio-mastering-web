@@ -1,0 +1,323 @@
+:root {
+    --text-white: #ffffff;
+    --text-muted: rgba(255, 255, 255, 0.85);
+    --card-bg: rgba(255, 255, 255, 0.86);
+    --card-text: #1c1917;
+    --card-subtext: #78716c;
+    --btn-dark: #29221e;
+    --btn-dark-hover: #3d332d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--text-white);
+    background-color: #182b68;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+/* Фоновая иллюстрация из папки assets */
+.hero-wrapper {
+    min-height: 100vh;
+    background: 
+        linear-gradient(90deg, rgba(16, 36, 108, 0.55) 0%, rgba(16, 36, 108, 0.1) 55%, rgba(0, 0, 0, 0) 100%),
+        url('assets/hero-bg.png') center bottom / cover no-repeat;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Шапка */
+.header {
+    padding: 28px 0;
+}
+
+.header__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--text-white);
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.logo__icon {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.nav__list {
+    display: flex;
+    list-style: none;
+    gap: 36px;
+}
+
+.nav__link {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav__link:hover {
+    color: var(--text-white);
+}
+
+/* Кнопки */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 999px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn--light {
+    background: rgba(255, 255, 255, 0.92);
+    color: #1c1917;
+    padding: 12px 22px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.btn--light:hover {
+    background: #ffffff;
+}
+
+.btn--dark {
+    background: var(--btn-dark);
+    color: var(--text-white);
+    padding: 8px 10px 8px 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.btn--dark:hover {
+    background: var(--btn-dark-hover);
+}
+
+.btn__circle-arrow {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.btn--ghost {
+    color: var(--text-white);
+    padding: 12px 16px;
+    font-weight: 500;
+}
+
+.btn__play {
+    font-size: 10px;
+    opacity: 0.85;
+}
+
+/* Главный экран */
+.hero {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 40px 0 80px;
+}
+
+.hero__container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.hero__eyebrow {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.hero__title {
+    font-size: clamp(36px, 4.5vw, 56px);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 22px;
+    max-width: 520px;
+}
+
+.hero__subtitle {
+    font-size: 17px;
+    line-height: 1.55;
+    color: var(--text-muted);
+    max-width: 460px;
+    margin-bottom: 34px;
+}
+
+.hero__actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 42px;
+}
+
+.hero__footnote {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Правая часть: карточки этапов */
+.hero__cards {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    align-items: flex-end;
+}
+
+.status-card {
+    background: var(--card-bg);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 18px;
+    padding: 18px 22px;
+    width: 100%;
+    max-width: 310px;
+    color: var(--card-text);
+    box-shadow: 0 18px 40px rgba(24, 34, 68, 0.16);
+}
+
+/* Лесенка карточек как на макете */
+.status-card--03 {
+    margin-right: 10px;
+}
+
+.status-card--02 {
+    margin-right: 95px;
+    max-width: 330px;
+}
+
+.status-card--01 {
+    margin-right: 180px;
+}
+
+.status-card__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.status-card__label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--card-subtext);
+}
+
+.status-card__num {
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.status-card__num--green { color: #22c55e; }
+.status-card__num--red { color: #ef4444; }
+.status-card__num--blue { color: #6366f1; }
+
+.status-card__title {
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.icon-check { color: #22c55e; font-weight: 700; }
+.icon-warn { color: #ef4444; font-weight: 700; }
+
+.status-card__desc {
+    font-size: 12px;
+    color: var(--card-subtext);
+}
+
+/* Декоративная звуковая волна */
+.waveform {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    height: 22px;
+    margin: 10px 0 8px;
+}
+
+.waveform span {
+    display: block;
+    width: 3px;
+    border-radius: 2px;
+    background: #818cf8;
+    height: 45%;
+}
+
+.waveform span:nth-child(odd) { height: 70%; }
+.waveform span:nth-child(3n) { height: 35%; }
+
+.waveform span.is-peak {
+    background: #ef4444;
+    height: 100%;
+}
+
+/* Адаптив под планшеты и смартфоны */
+@media (max-width: 1024px) {
+    .hero__container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero__cards {
+        align-items: flex-start;
+    }
+
+    .status-card--03,
+    .status-card--02,
+    .status-card--01 {
+        margin-right: 0;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        display: none;
+    }
+}
